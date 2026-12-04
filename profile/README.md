@@ -9,11 +9,3 @@ Thanks linx3141
 
 
 网站Website:liuweien339-sys.github.io/TWKP
-
-鸣谢名单
-
-BakaSU - @BakaSU
-
-DroidSpaces @ravindu644
-
-NoMount @maxsteeel
